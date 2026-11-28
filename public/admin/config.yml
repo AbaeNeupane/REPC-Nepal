@@ -6,7 +6,7 @@
 
 backend:
   name: github
-  repo: AbaeNeupane/repcnepal
+  repo: AbaeNeupane/REPC-Nepal
   branch: main
   base_url: https://repcnepal.org.np
   auth_endpoint: api/auth      # served by api/auth.js
