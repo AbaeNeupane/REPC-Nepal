@@ -66,7 +66,7 @@ A Nepal where every citizen enjoys their fundamental rights with dignity; where 
 
 ## Affiliations
 
-REPC-Nepal is affiliated with the **Social Welfare Council** (Samaj Kalyan Parishad) under the Social Welfare Act, 2049, and the **Mediation Council of Nepal** (Melmilaap Parishad) under the Mediation Act, 2068.
+REPC-Nepal is affiliated with the **Social Welfare Council** (Samaj Kalyan Parishad) under the Social Welfare Act, 2049 B.S, and the **Mediation Council of Nepal** (Melmilaap Parishad) under the Mediation Act, 2068 B.S.
 
 ---
 
